@@ -1,0 +1,42 @@
+front.stl No error 1 solids 33.53 cm3
+STL triangles and edge counts: pass
+back.stl No error 1 solids 34.02 cm3
+STL triangles and edge counts: pass
+caps_x3.stl No error 3 solids 0.78 cm3
+STL triangles and edge counts: pass
+front_carriers_x3.stl No error 3 solids 0.68 cm3
+STL triangles and edge counts: pass
+fit_test_only.stl No error 4 solids 2.27 cm3
+STL triangles and edge counts: pass
+V4.2 / 3.5H / dimensions mm / overlap threshold 1e-5 mm3
+Static pairs 102 144 319 PASS
+glass to rear shell 1.55
+flexL to rear shell 1.55
+flexR to rear shell 1.55
+Static pairs 103.2 145.5 319 PASS
+glass to rear shell 1.55
+flexL to rear shell 1.662
+flexR to rear shell 1.662
+OK battery minimum 3D gap 7.465
+wires battery minimum 3D gap 3.665
+wires back minimum 3D gap 2.65
+OK_shoe back minimum 3D gap 0.4
+adapter pcb minimum 3D gap 2.5
+adapter back minimum 3D gap 0.7
+Adapter upward gap 3.8
+03 access open at X19 Y134.2, nearest slider
+Original mounting posts unchanged [(14.5, 4.4), (14.5, 45.2), (56.8, 45.2)]
+OK front insert path pass, rest gap 0.3 cap vs housing travel 0.60 pass
+PREV front insert path pass, rest gap 0.3 cap vs housing travel 0.60 pass
+NEXT front insert path pass, rest gap 0.3 cap vs housing travel 0.60 pass
+Loaded lid dx dy -0.2 -0.2 45 positions including seated PASS
+Loaded lid dx dy -0.2 0 45 positions including seated PASS
+Loaded lid dx dy -0.2 0.2 45 positions including seated PASS
+Loaded lid dx dy 0 -0.2 45 positions including seated PASS
+Loaded lid dx dy 0 0 45 positions including seated PASS
+Loaded lid dx dy 0 0.2 45 positions including seated PASS
+Loaded lid dx dy 0.2 -0.2 45 positions including seated PASS
+Loaded lid dx dy 0.2 0 45 positions including seated PASS
+Loaded lid dx dy 0.2 0.2 45 positions including seated PASS
+TF feed PASS. Remove card for opening and closing.
+Excludes full routed FFC/FPC, actual solder and glue, spring response, screws and manufacturing tolerances.

@@ -1,0 +1,37 @@
+# Local agent notes & IDE
+AGENTS.md
+.vscode/
+**/__pycache__/
+*.pyc
+
+# Vendor docs, archives & original STLs (large / third-party)
+示例和操作说明/
+*.zip
+case/ergo/
+case/V4/
+case/V41/
+case/build_v2_case.py
+case/build_v4.py
+case/build_v41.py
+case/render_v4.py
+case/virtual_assembly*
+case/wiring_guide.png
+case/V3_preview.png
+case/01_thick_back.stl
+case/02_thick_front.stl
+case/03_button_cap*.stl
+case/04_small_plate.stl
+case/01_ergo_back_v2.stl
+case/02_ergo_front_v2.stl
+case/V2_preview.png
+case/ED060KD1_*.png
+case/insulation_guide.png
+case/bent_pin_diagram.png
+case/ffc_study.py
+case/render_v41.py
+
+# Large font binaries & copyrighted books
+tools/*.bin
+tools/*.ttf
+tools/*.otf
+*.epub
