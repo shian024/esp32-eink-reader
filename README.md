@@ -18,9 +18,9 @@
 
 | 部件 | 规格 / 型号 | 说明 |
 | --- | --- | --- |
-| 主控驱动板 | **EPDiy V7 改版驱动板** (`For 34P`) | ESP32-S3-N16R8（16 MB Flash / 8 MB OPI PSRAM），内置锂电充放电管理、硬件 VCOM 电位器、独立 UART0 |
+| 主控驱动板 | **EPDiy V7 改版驱动板** (`For 34P`，闲鱼“记得带马扎”) | ESP32-S3-N16R8（16 MB Flash / 8 MB OPI PSRAM），内置锂电充放电管理、硬件 VCOM 电位器、独立 UART0 |
 | 墨水屏 | **E Ink ED060KD1-S1** | 6.0 英寸，1448 × 1072，300 PPI，8-bit 34 Pin 并口，无触摸 |
-| 排线与转接 | `ED060KD1` 34P 线序重排转接板 + 5 cm 34P 同向 FFC | 不可直插裸屏，需经转接板 |
+| 排线与转接 | `ED060KD1` 34P 线序重排转接板（闲鱼“记得带马扎”）+ 5 cm 34P 同向 FFC | 不可直插裸屏，需经转接板 |
 | 存储 | 32 GB MicroSD (TF) 卡 | FAT32，`SD_MMC 1-bit` 模式 |
 | 电池 | **605080** 聚合物锂电池 | `3.7 V / 3000 mAh`（`81.87 × 49.77 × 5.82 mm`，自带保护板，PH2.0 插头） |
 | 侧边按键 | 轻触微动开关 × 3 | 计划外接至右侧边（确认 / 上翻 / 下翻） |
@@ -91,4 +91,5 @@ Elink-Reader/
 ## 致谢
 
 - 墨水屏底层驱动基于开源项目 [vroland/epdiy](https://github.com/vroland/epdiy)。
+- 硬件驱动板（EPDiy V7 改版 `For 34P`）及 `ED060KD1` 线序重排转接板来自闲鱼卖家 **“记得带马扎”**，感谢提供的硬件方案与调试支持。
 - 中文字体测试使用了开源字体 [LXGW WenKai (霞鹜文楷)](https://github.com/lxgw/LxgwWenKai)。
